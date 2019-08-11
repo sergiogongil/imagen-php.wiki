@@ -1,0 +1,1 @@
+Lo que para algunos puede parecer obvio, para otros no lo es tanto. :)
