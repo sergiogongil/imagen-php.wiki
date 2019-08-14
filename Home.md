@@ -9,7 +9,7 @@ o si su sistema no hace uso de la extensión de formato, así:
 Si quiere definir el ancho y alto de la imagen, se usan las variables GET para este fin, ejemplo:
 <pre>&lt;img src="img.php?n=imagen.jpg&x=600&y=400"&gt;</pre>
 
-Edite su propia imagen de marca de agua y apliquela a sus imágenes de este modo:
+Edite su propia imagen de marca de agua (estampa.png) y aplíquela a sus imágenes de este modo:
 <pre>&lt;img src="img.php?n=imagen.jpg&m=1"&gt;</pre>
 
 Si quiere incrustar un texto en la imagen:
