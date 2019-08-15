@@ -7,7 +7,7 @@ o si su sistema no hace uso de la extensión de formato, así:
 <pre>&lt;img src="<b>img.php?n=imagen</b>"&gt;</pre>
 
 Si quiere definir el ancho y alto de la imagen, se usan las variables GET para este fin, ejemplo:
-<pre>&lt;img src="img.php?n=imagen.jpg<b>&x=600&y=400</b>"&gt;</pre>
+<pre>&lt;img src="img.php?n=imagen.jpg&<b>x=600&y=400</b>"&gt;</pre>
 
 Edite su propia imagen de marca de agua (estampa.png) y aplíquela a sus imágenes de este modo:
 <pre>&lt;img src="img.php?n=imagen.jpg&<b>m=1</b>"&gt;</pre>
