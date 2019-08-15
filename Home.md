@@ -6,6 +6,7 @@ Para usar la clase <b><i>img.php</i></b> solo tiene que hacer una llamada desde 
 o si su sistema no hace uso de la extensión de formato, así:
 <pre>&lt;img src="<b>img.php?n=imagen</b>"&gt;</pre>
 
+<h2>También puede definir las siguientes propiedades</h2>
 Si quiere definir el ancho y alto de la imagen, se usan las variables GET para este fin, ejemplo:
 <pre>&lt;img src="img.php?n=imagen.jpg&<b>x=600&y=400</b>"&gt;</pre>
 
