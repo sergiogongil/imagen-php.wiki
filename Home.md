@@ -1,7 +1,7 @@
 Welcome to the imagen-php wiki!
 
-Para usar la clase > img.php solo tiene que hacer una llamada desde HTML como si de una imagen normal se tratase, indicando el nombre de la imagen en la variable GET "n", ejemplo:
-<pre>&lt;img src="img.php?n=imagen.jpg"&gt;</pre>
+Para usar la clase img.php solo tiene que hacer una llamada desde HTML como si de una imagen normal se tratase, indicando el nombre de la imagen en la variable GET "n", ejemplo:
+<pre>&lt;img src="**img.php?n=imagen.jpg**"&gt;</pre>
 
 o si su sistema no hace uso de la extensión de formato, así:
 <pre>&lt;img src="**img.php?n=imagen**"&gt;</pre>
