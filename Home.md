@@ -1,6 +1,6 @@
 Welcome to the imagen-php wiki!
 
-Para usar las clase img.php solo tiene que hacer una llamada desde HTML como si de una imagen normal se tratase, indicando el nombre de la imagen en la variable GET "n", ejemplo:
+Para usar la clase > img.php solo tiene que hacer una llamada desde HTML como si de una imagen normal se tratase, indicando el nombre de la imagen en la variable GET "n", ejemplo:
 <pre>&lt;img src="img.php?n=imagen.jpg"&gt;</pre>
 
 o si su sistema no hace uso de la extensión de formato, así:
@@ -15,3 +15,5 @@ Edite su propia imagen de marca de agua (estampa.png) y aplíquela a sus imágen
 Si quiere incrustar un texto en la imagen:
 <pre>&lt;img src="img.php?n=imagen.jpg&t=Hello World!"&gt;</pre>
 
+Para transformar sus imágenes a blanco y negro:
+<pre>&lt;img src="img.php?n=imagen.jpg&b=1"&gt;</pre>
