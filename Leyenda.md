@@ -1,4 +1,4 @@
-La clase <b>img.php</p> puede ser llamada desde HTML como una imagen normal de este modo:
+La clase <b>img.php</b> puede ser llamada desde HTML como una imagen normal de este modo:
 <pre>&lt;img src="<b>img.php</b>"&gt;</pre>
 
 <table>
@@ -8,7 +8,7 @@ La clase <b>img.php</p> puede ser llamada desde HTML como una imagen normal de e
    </tr>
 
    <tr>
-      <td>t</td>
+      <td>n</td>
       <td>Nombre de la imagen</td>
    </tr>
 
@@ -42,3 +42,5 @@ La clase <b>img.php</p> puede ser llamada desde HTML como una imagen normal de e
    </tr>
 </table>
 
+Ejemplo:
+<pre>&lt;img src="<b>img.php?n=imagen.jpg&x=600&y=400&nt=1&b=1&t=Hola Mundo!&m=1</b>"&gt;</pre>
