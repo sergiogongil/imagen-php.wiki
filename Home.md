@@ -4,7 +4,7 @@ Para usar la clase > img.php solo tiene que hacer una llamada desde HTML como si
 <pre>&lt;img src="img.php?n=imagen.jpg"&gt;</pre>
 
 o si su sistema no hace uso de la extensión de formato, así:
-<pre>&lt;img src="img.php?n=imagen"&gt;</pre>
+<pre>&lt;img src="**img.php?n=imagen**"&gt;</pre>
 
 Si quiere definir el ancho y alto de la imagen, se usan las variables GET para este fin, ejemplo:
 <pre>&lt;img src="img.php?n=imagen.jpg&x=600&y=400"&gt;</pre>
