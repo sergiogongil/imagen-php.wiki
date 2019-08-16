@@ -16,5 +16,5 @@ Edite su propia imagen de marca de agua (estampa.png) y aplíquela a sus imágen
 Si quiere incrustar un texto en la imagen:
 <pre>&lt;img src="img.php?n=imagen.jpg&<b>t=Hello World!</b>"&gt;</pre>
 
-Para transformar sus imágenes a blanco y negro:
-<pre>&lt;img src="img.php?n=imagen.jpg&<b>b=1</b>"&gt;</pre>
+Aplicar filtros de imagen:
+<pre>&lt;img src="img.php?n=imagen.jpg&<b>f=1</b>"&gt;</pre>
