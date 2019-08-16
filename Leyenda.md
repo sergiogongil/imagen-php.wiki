@@ -23,13 +23,8 @@ La clase <b>img.php</b> puede ser llamada desde HTML como una imagen normal de e
    </tr>
 
    <tr>
-      <td>nt</td>
-      <td>Filtro de Imagen en negativo</td>
-   </tr>
-
-   <tr>
-      <td>b</td>
-      <td>Imagen en Blanco y Negro</td>
+      <td>f</td>
+      <td>Filtros de imagen</td>
    </tr>
 
    <tr>
@@ -43,4 +38,4 @@ La clase <b>img.php</b> puede ser llamada desde HTML como una imagen normal de e
 </table>
 
 Ejemplo:
-<pre>&lt;img src="<b>img.php?n=imagen.jpg&x=600&y=400&nt=1&b=1&t=Hola Mundo!&m=1</b>"&gt;</pre>
+<pre>&lt;img src="<b>img.php?n=imagen.jpg&x=600&y=400&f=1&t=Hola Mundo!&m=1</b>"&gt;</pre>
