@@ -35,6 +35,10 @@ La clase <b>img.php</b> puede ser llamada desde HTML como una imagen normal de e
       <td>m</td>
       <td>Marca de agua</td>
    </tr>
+   <tr>
+      <td>e</td>
+      <td>Efectos de imagen</td>
+   </tr>
 </table>
 
 Ejemplo:
