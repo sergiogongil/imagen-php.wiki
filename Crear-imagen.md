@@ -1,0 +1,3 @@
+Posiblemente quiera mostrar una dirección de e-mail a sus usuario, pero no quiera que sea rastreada o identificada por rastreadores. O simplemente quiera mostrar un texto que no sea rastreable. Para estos y otros casos, podemos usar la función <code>icrear</code> que creara una imagen a partir de un texto, donde podrá definir tanto el texto como el tamaño de la imagen.
+
+<pre><img src="img.php?n=icrear&x=220&y=55&t=info@guardianweb.es"></pre>
