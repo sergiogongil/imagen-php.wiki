@@ -39,6 +39,14 @@ La clase <b>img.php</b> puede ser llamada desde HTML como una imagen normal de e
       <td>e</td>
       <td>Efectos de imagen</td>
    </tr>
+   <tr>
+      <td>icrear</td>
+      <td>Crear imagen a partir de un texto</td>
+   </tr>
+   <tr>
+      <td>captcha</td>
+      <td>Genera imagen Captcha</td>
+   </tr>
 </table>
 
 Ejemplo:
