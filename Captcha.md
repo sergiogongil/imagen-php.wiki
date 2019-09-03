@@ -14,5 +14,5 @@ session_start();     /* Se usa para el Captcha*/
 Y para verificar el código Captcha en tus formularios, tendrás que comprobar que coincida el código de sesión generado, con el introducido por el usuario.
 <br>Ejemplo:
 <pre>
-if($_POST["codigo"] == $_SESSION['id_sesion']){ /* procesa formulario */ }else{ echo 'Los códigos no coinciden.'; }
+if($_POST["codigo"] == $_SESSION['tmptxt']){ /* Coinciden! procesa formulario */ }else{ echo 'Los códigos no coinciden.'; }
 </pre>
